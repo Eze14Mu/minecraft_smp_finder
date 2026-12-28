@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b120d">
+<meta name="description" content="Discover Minecraft Server Finder, follow development, explore features and read the latest updates.">
+<title>Minecraft Server Finder — Official</title>
+<style>
+:root{--bg:#0b120d;--surface:#111b14;--surface2:#17251a;--line:#293b2d;--green:#75ed91;--green2:#3ebd62;--text:#f1f7f2;--muted:#a2b2a5;--gold:#e8cb78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+header{height:76px;position:sticky;top:0;z-index:10;background:#0b120de8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.5px}.brand-icon{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#9bffae,#35a954);display:grid;place-items:center;color:#102015;font-size:22px;box-shadow:0 8px 25px #43c56835}.brand small{display:block;color:#91a697;font-size:9px;letter-spacing:2px;margin-top:2px}nav{display:flex;gap:25px;align-items:center}nav a{font-size:13px;color:#bdcabe;font-weight:650}nav a:hover{color:var(--green)}.nav-cta,.button{background:var(--green);color:#102015;padding:11px 17px;border-radius:10px;font-size:13px;font-weight:900;border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px}.nav-cta:hover,.button:hover{background:#9af6ad;transform:translateY(-1px)}
+.hero{padding:95px 0 75px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#24482b 0,transparent 60%);position:relative}.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid #477d51;background:#172b1c;border-radius:99px;color:#a5f1b4;font-size:11px;font-weight:850;letter-spacing:1.2px;text-transform:uppercase}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}h1{font-size:clamp(42px,7vw,76px);line-height:1.01;letter-spacing:-4px;margin:24px auto 18px;max-width:900px}h1 span{color:var(--green)}.hero p{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.8;font-size:16px}.hero-actions{display:flex;justify-content:center;gap:12px;margin-top:29px;flex-wrap:wrap}.button.secondary{background:#1a2a1e;color:#dce9de;border:1px solid #39513d}.hero-note{margin-top:18px;color:#829487;font-size:11px}
+.preview{max-width:830px;margin:0 auto 0;background:#111a14;border:1px solid #36513b;border-radius:18px;padding:13px;box-shadow:0 30px 90px #0008;text-align:left}.preview-top{height:30px;display:flex;align-items:center;gap:6px;padding:0 5px 10px;border-bottom:1px solid #ffffff12}.window-dot{height:8px;width:8px;border-radius:50%;background:#607264}.preview-content{display:grid;grid-template-columns:180px 1fr;min-height:205px}.preview-side{border-right:1px solid #ffffff12;padding:17px 12px}.side-line{height:9px;border-radius:9px;background:#293a2d;margin:0 0 15px;width:78%}.side-line.active{background:#4f9b5e;width:90%}.preview-main{padding:18px}.mock-title{font-weight:850;font-size:17px}.mock-sub{color:#8fa194;font-size:11px;margin:6px 0 17px}.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mock-card{background:#19271d;border:1px solid #2c4131;border-radius:10px;padding:12px}.mock-icon{font-size:21px}.mock-card b{display:block;font-size:11px;margin:8px 0 4px}.mock-card small{font-size:9px;color:#9aac9f}.online{color:#8df2a2}
+section{padding:76px 0}.section-label{color:var(--green);font-size:11px;letter-spacing:2px;font-weight:900;text-transform:uppercase}.section-title{font-size:clamp(28px,4vw,42px);letter-spacing:-1.7px;margin:10px 0}.section-desc{color:var(--muted);max-width:650px;line-height:1.7;font-size:14px}.center{text-align:center}.center .section-desc{margin:0 auto}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:32px}.feature{padding:22px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#17231a,#111913)}.feature-icon{width:43px;height:43px;border-radius:12px;background:#213a27;display:grid;place-items:center;font-size:21px;margin-bottom:17px}.feature h3{margin:0 0 8px;font-size:16px}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.info-box{border:1px solid var(--line);background:var(--surface);border-radius:17px;padding:24px}.checklist{display:grid;gap:15px;margin-top:23px}.check{display:flex;gap:12px;color:#c8d5ca;font-size:13px;line-height:1.6}.check span{color:var(--green);font-weight:900}.status-box{padding:22px;border:1px solid #34513a;border-radius:15px;background:#142219}.status-head{display:flex;justify-content:space-between;gap:15px;align-items:center}.status-pill{background:#1c3b25;color:#a5f1b4;border-radius:99px;padding:6px 10px;font-size:10px;font-weight:900}.progress{height:7px;border-radius:9px;background:#2a3a2d;margin:16px 0 9px;overflow:hidden}.progress span{display:block;width:35%;height:100%;background:var(--green);border-radius:9px}.status-box p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+.updates{background:#0e1711;border-top:1px solid #ffffff0d;border-bottom:1px solid #ffffff0d}.update-list{display:grid;gap:13px;margin-top:30px}.update{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:22px;border:1px solid var(--line);background:var(--surface);border-radius:14px}.update-date{font-size:11px;color:#8fa194;padding-top:3px}.update h3{margin:0 0 7px;font-size:16px}.update p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}.label{display:inline-block;margin-top:11px;font-size:9px;letter-spacing:1px;font-weight:900;text-transform:uppercase;color:#b8eec2;background:#1b3521;border:1px solid #315c3a;border-radius:99px;padding:5px 8px}.roadmap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}.roadmap{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.roadmap h3{font-size:14px;margin:0 0 15px}.roadmap ul{padding-left:17px;margin:0;color:var(--muted);font-size:12px;line-height:2}.roadmap.now{border-color:#477b50}.roadmap.now h3{color:var(--green)}
+.faq{max-width:790px;margin:28px auto 0}.faq details{border-bottom:1px solid var(--line);padding:17px 3px}.faq summary{font-size:14px;font-weight:750;cursor:pointer}.faq p{color:var(--muted);font-size:13px;line-height:1.7}
+.download{padding:42px;border:1px solid #3d6946;border-radius:20px;background:radial-gradient(ellipse at 90% 0%,#2b5833 0,transparent 55%),#142219;display:flex;justify-content:space-between;align-items:center;gap:25px}.download h2{font-size:30px;letter-spacing:-1px;margin:8px 0}.download p{color:#b0c1b3;font-size:13px;line-height:1.7;margin:0;max-width:550px}.download .button{margin-top:18px}
+footer{border-top:1px solid #ffffff12;padding:27px 0;color:#899b8d;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:var(--green)}
+@media(max-width:760px){nav{gap:13px}nav a{font-size:11px}nav a:nth-child(2),nav a:nth-child(4){display:none}.feature-grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:25px}.roadmap-grid{grid-template-columns:1fr}.download{padding:28px;display:block}.download .button{width:100%}}
+@media(max-width:520px){.container{width:min(100% - 30px,1120px)}header{height:67px}.brand{font-size:12px}.brand-icon{width:35px;height:35px}.nav-cta{padding:9px 10px;font-size:11px}.hero{padding:68px 0 52px}h1{letter-spacing:-2.5px}.preview-content{grid-template-columns:95px 1fr}.preview-side{padding:15px 8px}.mock-cards{grid-template-columns:1fr}.mock-card:nth-child(n+2){display:none}.mock-card{display:flex;align-items:center;gap:10px}.mock-card b{margin:0}.feature-grid{grid-template-columns:1fr}.update{grid-template-columns:1fr;gap:8px;padding:18px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#home"><span class="brand-icon">⛏</span><span>MINECRAFT SERVER FINDER<small>OFFICIAL PROJECT WEBSITE</small></span></a>
+<nav><a href="#features">Features</a><a href="#updates">Updates</a><a href="#roadmap">Roadmap</a><a href="#about">About</a></nav>
+<a class="nav-cta" href="#download">Get the app ↗</a>
+</div></header>
+
+<main id="home">
+<div class="hero container">
+<div class="badge"><i class="pulse"></i> THE HOME OF MINECRAFT SERVER DISCOVERY</div>
+<h1>Your next Minecraft<br><span>adventure starts here.</span></h1>
+<p>Minecraft Server Finder is being built to help players discover servers, check server information and find their next multiplayer community. Follow the project here for features, development news and updates.</p>
+<div class="hero-actions"><a class="button" href="#features">Explore the features ↓</a><a class="button secondary" href="#updates">See what's new</a></div>
+<div class="hero-note">Independent community project · Not affiliated with Mojang or Microsoft</div>
+</div>
+
+<div class="container"><div class="preview">
+<div class="preview-top"><i class="window-dot"></i><i class="window-dot"></i><i class="window-dot"></i><span style="font-size:10px;color:#819385;margin-left:8px">Minecraft Server Finder — app preview</span></div>
+<div class="preview-content"><aside class="preview-side"><div class="side-line active"></div><div class="side-line"></div><div class="side-line"></div><div class="side-line"></div><div class="side-line"></div></aside>
+<div class="preview-main"><div class="mock-title">Discover servers</div><div class="mock-sub">Find a world that feels like home.</div><div class="mock-cards"><div class="mock-card"><span class="mock-icon">🌲</span><div><b>Survival Worlds</b><small class="online">Explore communities</small></div></div><div class="mock-card"><span class="mock-icon">⚔️</span><div><b>Game Modes</b><small>Find your play style</small></div></div><div class="mock-card"><span class="mock-icon">🌐</span><div><b>Server Status</b><small>Check server details</small></div></div></div></div></div>
+</div></div>
+
+<section id="about"><div class="container split">
+<div><div class="section-label">About the project</div><h2 class="section-title">One place to discover your next server.</h2><p class="section-desc">Finding a Minecraft server you enjoy should be simple. Minecraft Server Finder aims to bring useful server discovery tools into one easy-to-use application, whether you're looking for a new survival world, minigames or a place to play with friends.</p>
+<div class="checklist"><div class="check"><span>✓</span><div>Discover servers and explore different communities.</div></div><div class="check"><span>✓</span><div>See useful server information before you join.</div></div><div class="check"><span>✓</span><div>Keep up with new features, fixes and improvements.</div></div></div></div>
+<div class="info-box"><div class="section-label">Project status</div><div class="status-box" style="margin-top:15px"><div class="status-head"><b>Development in progress</b><span class="status-pill">IN DEVELOPMENT</span></div><div class="progress"><span></span></div><p>This is the official project website. Development progress, release information and feature details will be posted here as the application evolves.</p></div><p style="color:var(--muted);font-size:12px;line-height:1.7;margin:17px 0 0">The feature list and roadmap below describe the project direction. Features will be marked as available when they are actually released.</p></div>
+</div></section>
+
+<section id="features"><div class="container center"><div class="section-label">What it does</div><h2 class="section-title">Built for Minecraft players.</h2><p class="section-desc">A look at the core ideas behind Minecraft Server Finder. Planned features may change as development continues.</p>
+<div class="feature-grid">
+<div class="feature"><div class="feature-icon">🔎</div><h3>Server discovery</h3><p>Find Minecraft servers to explore and discover communities that match your interests.</p></div>
+<div class="feature"><div class="feature-icon">📡</div><h3>Server status</h3><p>Check whether a server is online and view useful connection information.</p></div>
+<div class="feature"><div class="feature-icon">🎮</div><h3>Java & Bedrock</h3><p>Make it easier to find servers for the Minecraft edition you play.</p></div>
+<div class="feature"><div class="feature-icon">🧭</div><h3>Browse by play style</h3><p>Explore server types such as Survival, Skyblock, Lifesteal, Factions and more.</p></div>
+<div class="feature"><div class="feature-icon">⭐</div><h3>Favorites</h3><p>Keep track of servers you like and want to visit again.</p></div>
+<div class="feature"><div class="feature-icon">🛠️</div><h3>Ongoing improvements</h3><p>Follow new features, quality-of-life changes and bug fixes through the changelog.</p></div>
+</div></div></section>
+
+<section class="updates" id="updates"><div class="container"><div class="section-label">Development news</div><h2 class="section-title">Updates & changelog.</h2><p class="section-desc">The place to see what's new, what changed and what's coming next.</p>
+<div class="update-list">
+<article class="update"><div class="update-date">December 28, 2026</div><div><h3>Official website launched</h3><p>Welcome to the official Minecraft Server Finder project website. This is where application information, development announcements, planned features and future release notes will be shared.</p><span class="label">Website launch</span></div></article>
+<article class="update"><div class="update-date">Coming soon</div><div><h3>First application release</h3><p>Release notes and download information will be added here when the first public version is ready.</p><span class="label">Planned</span></div></article>
+</div>
+</div></section>
+
+<section id="roadmap"><div class="container"><div class="section-label">What's ahead</div><h2 class="section-title">The development roadmap.</h2><p class="section-desc">A transparent look at the project's direction. Items are goals, not promises or confirmed release dates.</p>
+<div class="roadmap-grid">
+<div class="roadmap"><h3>✓ Website foundation</h3><ul><li>Official project website</li><li>Features and project overview</li><li>Updates and roadmap pages</li></ul></div>
+<div class="roadmap now"><h3>◉ In development</h3><ul><li>Core application experience</li><li>Server discovery tools</li><li>Server information display</li></ul></div>
+<div class="roadmap"><h3>○ Future ideas</h3><ul><li>More server categories</li><li>Favorites and personalization</li><li>Community suggestions</li><li>More improvements from feedback</li></ul></div>
+</div></div></section>
+
+<section id="faq"><div class="container center"><div class="section-label">Need to know</div><h2 class="section-title">Frequently asked questions.</h2><div class="faq" style="text-align:left">
+<details><summary>Is Minecraft Server Finder available to download?</summary><p>The download button will be activated when a public application build is ready. Check the Updates section for release announcements.</p></details>
+<details><summary>Does it support Java and Bedrock?</summary><p>Supporting both Java Edition and Bedrock Edition is part of the project's direction. Check future release notes for the exact support included in each version.</p></details>
+<details><summary>Where can I see new features and bug fixes?</summary><p>Visit the Updates & Changelog section on this website. New entries can be added whenever a version or project update is released.</p></details>
+<details><summary>How can I report a bug or suggest a feature?</summary><p>Use the project's official support or community link once one is published. Until then, this website does not collect or send submissions.</p></details>
+</div></div></section>
+
+<section id="download"><div class="container"><div class="download"><div><div class="section-label">Get started</div><h2>Ready to find your next world?</h2><p>Minecraft Server Finder is in development. The official download link will appear here when a public release is available. Check back for news and updates.</p><a class="button" href="#updates">Follow development updates ↗</a></div><div style="font-size:65px">⛏️</div></div></div></section>
+</main>
+<footer><div class="container footer-inner"><span>© <span id="year"></span> Minecraft Server Finder. All rights reserved.</span><div class="footer-links"><a href="#about">About</a><a href="#updates">Changelog</a><a href="#faq">FAQ</a><a href="#home">Back to top ↑</a></div><span>Not affiliated with Mojang or Microsoft.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
